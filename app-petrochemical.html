@@ -1466,13 +1466,52 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
         <h3>Stay Updated on Cryovanta Innovations</h3>
         <p>Join our mailing list to receive technical updates, new product announcements, and industry insights.</p>
       </div>
-      <form class="mf-news-form" action="https://formspree.io/f/mjywgooe" method="POST">
-        <input type="hidden" name="_subject" value="New Newsletter Subscriber - Cryovanta">
+      <form class="mf-news-form" id="newsletter-form" action="https://formspree.io/f/mjywgooe" method="POST">
+        <input type="hidden" name="_subject" value="NEW NEWSLETTER SUBSCRIBER - Cryovanta">
         <label class="mf-news-vh" for="nl-email">Work email</label>
         <input id="nl-email" name="email" type="email" placeholder="Enter your work email" required autocomplete="email">
         <button type="submit">Subscribe</button>
+        <div id="newsletter-success" role="status" aria-live="polite" style="display: none; color: #00d2ff; font-weight: bold; margin-top: 10px;">Thank you! You will be getting our updates.</div>
       </form>
     </div>
+
+    <script>
+    (function () {
+      var form = document.getElementById('newsletter-form');
+      if (!form) return;
+      var success = document.getElementById('newsletter-success');
+      var field   = form.querySelector('input[type="email"]');
+      var button  = form.querySelector('button[type="submit"]');
+      var label   = form.querySelector('label');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+
+        var original = button.textContent;
+        button.disabled = true;
+        button.textContent = 'Sending\u2026';
+
+        fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Request failed');
+          if (label)  label.style.display  = 'none';
+          field.style.display  = 'none';
+          button.style.display = 'none';
+          success.style.display = 'block';
+        })
+        .catch(function () {
+          button.disabled = false;
+          button.textContent = original;
+          alert('Sorry \u2014 that did not go through. Please try again, or email sales@cryovantausa.com.');
+        });
+      });
+    })();
+    </script>
 
     <div class="mf-base">
       <span>Engineered &amp; Manufactured in the USA. Supported across North America. &nbsp;&copy;&nbsp;2013&ndash;2026</span>
