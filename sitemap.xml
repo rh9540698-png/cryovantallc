@@ -1,242 +1,431 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cryovantallc.com/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/products.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/pc-cryozero.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/pc-centraflow.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/pc-cryoforce.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/pc-subzero.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/pc-deepsend.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-800-product-card.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-700-product-card.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/pc-coriolis.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/pc-custom.jpg</image:loc>
+      <image:title>Cryovanta Product Range</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cryovantallc.com/contact.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://cryovantallc.com/cryozero.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cryovantallc.com/centraflow.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cryovantallc.com/cryoforce.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cryovantallc.com/subzero.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cryovantallc.com/deepsend.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cryovantallc.com/custom.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://cryovantallc.com/transmitters.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-800-smart-pressure-transmitter.jpg</image:loc>
+      <image:title>APEX 800 Smart Pressure Transmitter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-800-flanged-remote-seal.jpg</image:loc>
+      <image:title>APEX 800 Smart Pressure Transmitter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-800-gauge-front-view.jpg</image:loc>
+      <image:title>APEX 800 Smart Pressure Transmitter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-800-twin-remote-seals.jpg</image:loc>
+      <image:title>APEX 800 Smart Pressure Transmitter</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cryovantallc.com/cxt700.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-700-capacitive-transmitter.jpg</image:loc>
+      <image:title>APEX 700 Capacitive Transmitter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-700-front-view.jpg</image:loc>
+      <image:title>APEX 700 Capacitive Transmitter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-700-dual-remote-seal.jpg</image:loc>
+      <image:title>APEX 700 Capacitive Transmitter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-700-single-remote-seal.jpg</image:loc>
+      <image:title>APEX 700 Capacitive Transmitter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/cryozero.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryozero-hero.jpg</image:loc>
+      <image:title>CryoZero ZXO-CP Series Horizontal Cryogenic Centrifugal Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/zxo-view-angled.png</image:loc>
+      <image:title>CryoZero ZXO-CP Series Horizontal Cryogenic Centrifugal Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/zxo-view-front.png</image:loc>
+      <image:title>CryoZero ZXO-CP Series Horizontal Cryogenic Centrifugal Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/zxo-view-volute.png</image:loc>
+      <image:title>CryoZero ZXO-CP Series Horizontal Cryogenic Centrifugal Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryozero-impeller.jpg</image:loc>
+      <image:title>CryoZero ZXO-CP Series Horizontal Cryogenic Centrifugal Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryozero-nameplate.jpg</image:loc>
+      <image:title>CryoZero ZXO-CP Series Horizontal Cryogenic Centrifugal Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryozero-workshop.jpg</image:loc>
+      <image:title>CryoZero ZXO-CP Series Horizontal Cryogenic Centrifugal Pump</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/centraflow.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/centraflow-hero.jpg</image:loc>
+      <image:title>CentraFlow Series Heavy-Duty Process Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/centraflow-angle.jpg</image:loc>
+      <image:title>CentraFlow Series Heavy-Duty Process Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/centraflow-rear.jpg</image:loc>
+      <image:title>CentraFlow Series Heavy-Duty Process Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/centraflow-top.jpg</image:loc>
+      <image:title>CentraFlow Series Heavy-Duty Process Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/centraflow-seal.jpg</image:loc>
+      <image:title>CentraFlow Series Heavy-Duty Process Pump</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/cryoforce.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryoforce-hero.png</image:loc>
+      <image:title>CryoForce HD-Series Horizontal Multi-Stage Barrel Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryoforce-skid.jpg</image:loc>
+      <image:title>CryoForce HD-Series Horizontal Multi-Stage Barrel Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryoforce-cutaway.jpg</image:loc>
+      <image:title>CryoForce HD-Series Horizontal Multi-Stage Barrel Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryoforce-curve-2950.jpg</image:loc>
+      <image:title>CryoForce HD-Series Horizontal Multi-Stage Barrel Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cryoforce-curve-3600.jpg</image:loc>
+      <image:title>CryoForce HD-Series Horizontal Multi-Stage Barrel Pump</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/subzero.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/subzero-hero.jpg</image:loc>
+      <image:title>SubZero V-Series Vertical Cryogenic Submerged Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/subzero-housing.jpg</image:loc>
+      <image:title>SubZero V-Series Vertical Cryogenic Submerged Pump</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/deepsend.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/deepsend-hero.jpg</image:loc>
+      <image:title>DeepSend H-Series Heavy-Duty Vertical Cryogenic Pump</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/coriolis-meters.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cf-hero.jpg</image:loc>
+      <image:title>CryoFlow CMF-100 Series Coriolis Mass Flow Meter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cf-steel.jpg</image:loc>
+      <image:title>CryoFlow CMF-100 Series Coriolis Mass Flow Meter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/custom.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cst-skid.jpg</image:loc>
+      <image:title>Cryovanta Custom Engineered Cryogenic Solutions</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cst-cad.jpg</image:loc>
+      <image:title>Cryovanta Custom Engineered Cryogenic Solutions</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cst-site.jpg</image:loc>
+      <image:title>Cryovanta Custom Engineered Cryogenic Solutions</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cst-hoses.jpg</image:loc>
+      <image:title>Cryovanta Custom Engineered Cryogenic Solutions</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cryovantallc.com/cst-metering.jpg</image:loc>
+      <image:title>Cryovanta Custom Engineered Cryogenic Solutions</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cryovantallc.com/about.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/case-studies.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/markets.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/international.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/training.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/partner-application.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/support.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/hotline.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/spare-parts.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/repairs.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/onsite.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/commitment.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/case-study-cryozero.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/case-study-deepsend.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/case-study-subzero.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/case-study-centraflow.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cryovantallc.com/case-study-cryoflow.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/training-sessions.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/markets-lng.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/markets-oilgas.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/markets-power.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/markets-petrochemical.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/app-lng.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/app-marine.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/app-power.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/app-transport.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/app-petrochemical.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/app-industrial-gas.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/privacy.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://cryovantallc.com/terms.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
