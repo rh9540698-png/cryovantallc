@@ -7,7 +7,7 @@
 <meta name="description" content="The complete Cryovanta range: horizontal and vertical cryogenic pumps, CryoFuel skid systems, APEX 800 and APEX 700 pressure transmitters, flow metering skids and custom engineered solutions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* ==========================================================
    CRYOVANTA — ABOUT
@@ -34,8 +34,8 @@
 
   --maxw: 1240px;
   --header-h: 74px;
-  --font-head: 'Montserrat', system-ui, sans-serif;
-  --font-body: 'Inter', system-ui, sans-serif;
+  --font-head: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
 }
 
 *,*::before,*::after{box-sizing:border-box;border-radius:0}
@@ -57,7 +57,7 @@ figure{margin:0}
 }
 .kicker.on-dark{color:var(--accent);border-left-color:var(--accent)}
 h2.head{font-size:clamp(28px,3.9vw,44px);margin-bottom:22px}
-h3.head{font-size:21px;font-weight:700;margin-bottom:12px}
+h3.head{font-size:clamp(18px,1.9vw,21px);font-weight:700;margin-bottom:12px}
 .body-copy p + p{margin-top:18px}
 .cap{font-size:14px;font-style:italic;color:var(--slate);margin-top:14px;padding-left:14px;border-left:3px solid var(--accent-ink)}
 .rule-full{height:4px;background:var(--navy);width:100%}
@@ -1013,7 +1013,7 @@ body{top:0!important;position:static!important}
 .ck-actions{display:flex;flex-wrap:wrap;gap:12px;margin-left:auto}
 .ck-btn{
   display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
   padding:12px 24px;border-radius:0;border:1px solid transparent;white-space:nowrap;
   transition:background .2s,color .2s,border-color .2s;
@@ -1054,7 +1054,7 @@ body{top:0!important;position:static!important}
 .mf-contact a{color:#C8D0E2;transition:color .2s}
 .mf-contact a:hover{color:#27D0F1}
 .mf-intl{display:inline-flex;align-items:center;gap:8px;margin-top:18px;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
   color:#27D0F1;border-bottom:1px solid currentColor;padding-bottom:3px;transition:color .2s}
 .mf-intl:hover{color:#4FDCF8}
@@ -1062,7 +1062,7 @@ body{top:0!important;position:static!important}
 /* ---- middle: four link columns ---- */
 .mf-dir{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,3vw,44px);
   padding:clamp(34px,3.8vw,48px) 0;border-top:1px solid rgba(255,255,255,.12)}
-.mf-dir h3{font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+.mf-dir h3{font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:11.5px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;
   color:#ffffff;margin:0 0 18px}
 .mf-dir ul{list-style:none;margin:0;padding:0}
@@ -1096,7 +1096,7 @@ body{top:0!important;position:static!important}
   gap:22px 40px;padding:clamp(28px,3.2vw,38px) 0;
   border-top:1px solid rgba(255,255,255,.12)}
 .mf-news-copy{flex:1 1 320px;min-width:0}
-.mf-news-copy h3{font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+.mf-news-copy h3{font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(16px,1.9vw,19px);font-weight:700;letter-spacing:-.01em;
   color:#ffffff;margin:0 0 8px}
 .mf-news-copy p{margin:0;font-size:14.5px;line-height:1.65;color:#A9B6C6;max-width:56ch}
@@ -1105,7 +1105,7 @@ body{top:0!important;position:static!important}
   clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .mf-news-form input[type="email"]{
   flex:1 1 auto;min-width:0;
-  font-family:var(--font-body,Inter,system-ui,sans-serif);font-size:14.5px;line-height:1.5;
+  font-family:var(--font-body,Manrope,system-ui,sans-serif);font-size:14.5px;line-height:1.5;
   color:#ffffff;background:#1B2537;border:1px solid rgba(255,255,255,.22);
   padding:13px 15px;transition:border-color .18s,box-shadow .18s;appearance:none}
 .mf-news-form input[type="email"]::placeholder{color:#7B8A9D}
@@ -1114,7 +1114,7 @@ body{top:0!important;position:static!important}
   outline:none;border-color:#27D0F1;box-shadow:0 0 0 3px rgba(39,208,241,.22)}
 .mf-news-form button{
   flex:none;cursor:pointer;border:1px solid #27D0F1;background:#27D0F1;color:#08121F;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
   padding:13px 24px;transition:background .18s,border-color .18s}
 .mf-news-form button:hover{background:#4FDCF8;border-color:#4FDCF8}
@@ -1129,7 +1129,7 @@ body{top:0!important;position:static!important}
 /* ---- footer contact: two registered offices ---- */
 .mf-contact .mf-addr{display:block;line-height:1.6}
 .mf-contact .mf-addr b{display:block;margin-bottom:3px;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffffff}
 .mf-contact .mf-tel-note{color:#7B8A9D;font-size:13px}
 
@@ -1146,7 +1146,7 @@ body{top:0!important;position:static!important}
   display:flex;align-items:center;background:#0f172a;color:#ffffff}
 .util .wrap{display:flex;align-items:center;gap:26px;padding-block:0}
 .util a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;
-  font-family:var(--font-body,Inter,system-ui,sans-serif);font-size:13px;line-height:1;
+  font-family:var(--font-body,Manrope,system-ui,sans-serif);font-size:13px;line-height:1;
   color:#ffffff;transition:color .2s}
 .util a:hover{color:#27D0F1}
 .util svg{width:14px;height:14px;flex:none;color:#27D0F1}
@@ -1186,6 +1186,102 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
 }
 @media (max-width:400px){
   .util a:nth-child(2) span{display:none}
+}
+
+/* ---- footer contact: tight, icon-aligned, single vertical rhythm ---- */
+.mf-contact li{display:grid;grid-template-columns:17px 1fr;column-gap:12px;
+  align-items:start;padding:0 0 14px;font-size:14.5px;line-height:1.55;color:#C8D0E2}
+.mf-contact li:last-child{padding-bottom:0}
+.mf-contact svg{width:17px;height:17px;flex:none;margin-top:4px;color:#27D0F1}
+.mf-contact .mf-addr{display:block;line-height:1.55}
+.mf-contact .mf-addr b{display:block;margin-bottom:4px;
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
+  font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ffffff}
+.mf-contact .mf-addr{color:#A9B6C6}
+.mf-contact li a{color:#C8D0E2}
+.mf-contact li br + a{display:inline-block;margin-top:4px}
+.mf-contact .mf-tel-note{color:#7B8A9D;font-size:12.5px}
+.mf-intl{margin-top:22px}
+
+/* ---- case-study summary strip: same datasheet treatment as the product
+     spec strip (.readout) — light ground, hairline rules, dark values ---- */
+.czc-facts,.dsc-facts{background:var(--white);color:var(--charcoal);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.czc-facts .cell,.dsc-facts .cell{border-left:1px solid var(--line);
+  padding:clamp(24px,3vw,36px) clamp(18px,2.2vw,28px)}
+.czc-facts .cell:first-child,.dsc-facts .cell:first-child{border-left:0}
+.czc-facts dt,.dsc-facts dt{font-family:var(--font-head);font-size:10.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+.czc-facts dd,.dsc-facts dd{margin:0;font-family:var(--font-head);
+  font-size:clamp(25px,3.1vw,36px);font-weight:700;line-height:1.05;letter-spacing:-.02em;
+  color:var(--charcoal);font-variant-numeric:tabular-nums}
+.czc-facts .alt,.dsc-facts .alt{display:block;margin-top:8px;font-family:var(--font-body);
+  font-size:13.5px;font-weight:500;letter-spacing:0;color:var(--field-hint);
+  font-variant-numeric:tabular-nums}
+@media (max-width:1024px){
+  .czc-facts .cell:nth-child(odd),.dsc-facts .cell:nth-child(odd){border-left:0}
+  .czc-facts .cell:nth-child(n+3),.dsc-facts .cell:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:620px){
+  .czc-facts .cell,.dsc-facts .cell{border-left:0;border-top:1px solid var(--line)}
+  .czc-facts .cell:first-child,.dsc-facts .cell:first-child{border-top:0}
+}
+
+/* ==========================================================
+   ENGINEERING DATASHEET LAYER
+   Metric banners and spec tables restyled as technical
+   documents: no solid fills, hairline rules, tabular mono.
+   Colours unchanged — white ground, navy/teal accents.
+   ========================================================== */
+:root{--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* ---- metric banner: .readout ---- */
+.readout{background:var(--white);color:var(--charcoal);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.readout .cell{border-left:1px solid var(--line);
+  padding:clamp(24px,3vw,36px) clamp(18px,2.2vw,28px)}
+.readout .cell:first-child{border-left:0}
+.readout dt{font-family:var(--font-head);font-size:10.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:10px}
+.readout dd{font-family:var(--font-head);font-size:clamp(25px,3.1vw,36px);font-weight:700;
+  line-height:1.05;letter-spacing:-.02em;color:var(--charcoal);
+  font-variant-numeric:tabular-nums}
+.readout .alt{display:block;font-family:var(--font-body);font-size:13.5px;font-weight:500;
+  letter-spacing:0;color:var(--field-hint);margin-top:8px;
+  font-variant-numeric:tabular-nums}
+
+/* ---- metric banner: .tx-badges (transmitter pages) ---- */
+.tx-badges{background:var(--white);color:var(--charcoal);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tx-badges li{border-left:1px solid var(--line);padding:clamp(20px,2.4vw,28px) 16px}
+.tx-badges li:first-child{border-left:0}
+.tx-badges b{display:block;font-family:var(--font-head);font-weight:700;
+  font-size:clamp(19px,2.3vw,26px);line-height:1.1;letter-spacing:-.02em;
+  color:var(--charcoal);font-variant-numeric:tabular-nums}
+.tx-badges span{display:block;margin-top:9px;font-family:var(--font-head);
+  font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent-ink)}
+
+/* ---- spec tables ---- */
+table.spec thead th{background:transparent;color:var(--charcoal);
+  font-family:var(--font-head);font-size:10.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;
+  padding:0 20px 12px;border-bottom:2px solid var(--charcoal)}
+table.spec tbody tr:nth-child(even){background:transparent}
+table.spec th,table.spec td{border-left:0;border-right:0}
+table.spec td{padding:14px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+table.spec tbody tr:last-child td{border-bottom:1px solid var(--line)}
+table.spec td:first-child{font-family:var(--font-head);font-weight:600;
+  color:var(--charcoal);text-align:left;white-space:normal;padding-left:0}
+table.spec td:not(:first-child){font-family:var(--mono);font-size:13.5px;
+  line-height:1.6;color:var(--slate);font-variant-numeric:tabular-nums}
+table.spec thead th:first-child{padding-left:0}
+.tbl-wrap{border:0}
+
+@media (max-width:767px){
+  table.spec td{padding:12px 14px}
+  table.spec td:not(:first-child){font-size:12.5px}
+  table.spec td:first-child,table.spec thead th:first-child{padding-left:0}
 }
 
 /* ==========================================================
@@ -1423,6 +1519,7 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
           <a href="case-study-deepsend.html">DeepSend 2,000 kW</a>
           <a href="case-study-subzero.html">SubZero Prime Loss</a>
           <a href="case-study-cryoflow.html">CryoFlow Metering</a>
+          <a href="case-study-apex-800.html">APEX 800 Reliability</a>
         </div>
       </div>
       <a href="index.html#certifications">Certifications</a>
@@ -1505,6 +1602,7 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
       <a href="case-study-deepsend.html">DeepSend 2,000 kW</a>
       <a href="case-study-subzero.html">SubZero Prime Loss</a>
       <a href="case-study-cryoflow.html">CryoFlow Metering</a>
+      <a href="case-study-apex-800.html">APEX 800 Reliability</a>
     </div>
   </div>
   <a href="index.html#certifications">Certifications</a>
@@ -1637,9 +1735,9 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
         <a class="pc-hit" href="custom.html">
           <span class="ph"><img src="pc-custom.jpg" alt="Cryovanta custom-engineered skid package with control cabinet and stainless pressure vessels" loading="lazy" decoding="async" width="640" height="480"></span>
           <span class="bd">
-            <span class="cat">Bespoke</span>
+            <span class="cat">Custom</span>
             <h3>Custom Engineering</h3>
-            <span class="desc">Bespoke manifolds, exotic alloys and complete skid-mounted systems designed to your exact site specification.</span>
+            <span class="desc">Custom manifolds, specialised alloys and complete skid-mounted systems built to your site specification.</span>
             <span class="go">View Details <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
           </span>
         </a>
@@ -1675,8 +1773,8 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
       </div>
       <div>
         <ul class="mf-contact">
-          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>USA (Manufacturing)</b>30910 Kingsland Boulevard, Brookshire, Texas 77423</span></li>
-          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>Canada (Distribution)</b>Unit 116, Airport Business Park &mdash; Building G, 10770 25 Street NE, Calgary, AB T3N 1A6</span></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>USA</b>30910 Kingsland Boulevard, Brookshire, Texas 77423</span></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>Canada</b>Unit 116, Airport Business Park &mdash; Building G, 10770 25 Street NE, Calgary, AB T3N 1A6</span></li>
           <li><svg aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+12814735514">+1 281 473 5514</a> <span class="mf-tel-note">(US)</span><br><a href="tel:+14038004087">+1 (403) 800-4087</a> <span class="mf-tel-note">(Canada)</span></span></li>
           <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:sales@cryovantausa.com">sales@cryovantausa.com</a></li>
         </ul>

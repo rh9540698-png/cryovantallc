@@ -7,7 +7,7 @@
 <meta name="description" content="Cryovanta engineers and manufactures direct-coupled and submerged cryogenic pumps for the global LNG and industrial gas markets.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
    CRYOVANTA DESIGN SYSTEM
@@ -67,8 +67,8 @@
   --maxw: 1220px;
   --header-h: 76px;
 
-  --font-display: 'Montserrat', system-ui, sans-serif;
-  --font-body: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -252,7 +252,7 @@ p{margin:0}
 
 /* --- copy column --- */
 .product-body{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
-.product h3{font-size:23px;margin-bottom:12px}
+.product h3{font-size:clamp(19px,2.1vw,23px);margin-bottom:12px}
 .product p{color:var(--text-secondary);font-size:15.5px;margin-bottom:24px}
 .product .link{display:inline-flex;align-items:center;gap:8px;margin-top:auto;color:var(--accent);font-family:var(--font-display);font-weight:700;font-size:14.5px}
 .product .link svg{width:15px;height:15px;transition:transform .22s}
@@ -303,7 +303,7 @@ p{margin:0}
 .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
 .quote{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px 28px;display:flex;flex-direction:column;transition:.28s}
 .quote:hover{border-color:var(--border-strong);transform:translateY(-4px)}
-.quote .mark{font-family:var(--font-display);font-size:44px;line-height:1;color:var(--primary-500);margin-bottom:6px}
+.quote .mark{font-family:var(--font-display);font-size:clamp(34px,3.6vw,44px);line-height:1;color:var(--primary-500);margin-bottom:6px}
 .stars{display:flex;gap:3px;margin-bottom:16px}
 .stars svg{width:15px;height:15px;color:var(--accent)}
 .quote blockquote{margin:0 0 24px;font-size:15.5px;color:var(--text-secondary);flex:1}
@@ -942,7 +942,7 @@ body{top:0!important;position:static!important}
 .ck-actions{display:flex;flex-wrap:wrap;gap:12px;margin-left:auto}
 .ck-btn{
   display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
   padding:12px 24px;border-radius:0;border:1px solid transparent;white-space:nowrap;
   transition:background .2s,color .2s,border-color .2s;
@@ -983,7 +983,7 @@ body{top:0!important;position:static!important}
 .mf-contact a{color:#C8D0E2;transition:color .2s}
 .mf-contact a:hover{color:#27D0F1}
 .mf-intl{display:inline-flex;align-items:center;gap:8px;margin-top:18px;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
   color:#27D0F1;border-bottom:1px solid currentColor;padding-bottom:3px;transition:color .2s}
 .mf-intl:hover{color:#4FDCF8}
@@ -991,7 +991,7 @@ body{top:0!important;position:static!important}
 /* ---- middle: four link columns ---- */
 .mf-dir{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(24px,3vw,44px);
   padding:clamp(34px,3.8vw,48px) 0;border-top:1px solid rgba(255,255,255,.12)}
-.mf-dir h3{font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+.mf-dir h3{font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:11.5px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;
   color:#ffffff;margin:0 0 18px}
 .mf-dir ul{list-style:none;margin:0;padding:0}
@@ -1026,16 +1026,16 @@ body{top:0!important;position:static!important}
 .eng-cta{background:#0f172a;border-top:1px solid #334155;padding:clamp(56px,6.4vw,92px) 0}
 .eng-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,4.4vw,68px);align-items:start}
 
-.eng-tag{display:block;font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.eng-tag{display:block;font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
   color:#27D0F1;margin-bottom:18px}
-.eng-copy h2{font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.eng-copy h2{font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(27px,3.4vw,42px);font-weight:800;line-height:1.18;letter-spacing:-.02em;
   color:#ffffff;margin:0 0 18px;max-width:18ch}
 .eng-copy p{margin:0;font-size:16.5px;line-height:1.75;color:#C8D0E2;max-width:54ch}
 .eng-btn{display:inline-flex;align-items:center;gap:10px;margin-top:30px;
   background:#27D0F1;border:1px solid #27D0F1;color:#08121F;border-radius:0;
-  font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
   padding:16px 30px;transition:background .22s,border-color .22s}
 .eng-btn:hover{background:#4FDCF8;border-color:#4FDCF8;color:#08121F}
@@ -1052,17 +1052,17 @@ body{top:0!important;position:static!important}
 .eng-card .ic{width:46px;height:46px;display:grid;place-items:center;
   border:1px solid #334155;color:#27D0F1;margin-bottom:22px}
 .eng-card .ic svg{width:21px;height:21px}
-.eng-card h3{font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.eng-card h3{font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(19px,2.1vw,22px);font-weight:700;line-height:1.3;color:#ffffff;margin:0 0 12px}
 .eng-card > p{margin:0;font-size:15.5px;line-height:1.7;color:#C8D0E2}
 .eng-row{padding:22px 0;border-top:1px solid #334155}
 .eng-row:first-of-type{margin-top:26px}
 .eng-row .lbl{display:flex;align-items:center;gap:10px;
-  font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
   color:#7B8A9D;margin-bottom:9px}
 .eng-row .lbl svg{width:15px;height:15px;color:#27D0F1;flex:none}
-.eng-row a.val{font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.eng-row a.val{font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(17px,1.9vw,20px);font-weight:700;color:#ffffff;transition:color .2s;
   overflow-wrap:anywhere}
 .eng-row a.val:hover{color:#27D0F1}
@@ -1088,16 +1088,16 @@ body{top:0!important;position:static!important}
 .hp-about-fig{margin:0;padding:0;border:1px solid #E2E8F0;border-radius:0;overflow:hidden;
   background:#ffffff}
 .hp-about-fig img{width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;display:block}
-.hp-about-tag{display:block;font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.hp-about-tag{display:block;font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
   color:#097186;margin-bottom:16px}
-.hp-about-copy h2{font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.hp-about-copy h2{font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(25px,3.1vw,38px);font-weight:800;line-height:1.2;letter-spacing:-.02em;
   color:#0F172A;margin:0 0 20px;max-width:20ch}
 .hp-about-copy p{margin:0;font-size:16.5px;line-height:1.78;color:#475569;max-width:58ch}
 .hp-about-copy p + p{margin-top:16px}
 .hp-about-link{display:inline-flex;align-items:center;gap:9px;margin-top:30px;
-  font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
   color:#142D66;border-bottom:1px solid currentColor;padding-bottom:4px;transition:color .2s}
 .hp-about-link:hover{color:#097186}
@@ -1122,10 +1122,10 @@ body{top:0!important;position:static!important}
    ========================================================== */
 .hp-mfg{background:#FFFFFF;padding:clamp(56px,6.4vw,92px) 0}
 .hp-mfg-head{max-width:70ch;margin:0 0 clamp(30px,3.4vw,44px)}
-.hp-mfg-tag{display:block;font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.hp-mfg-tag{display:block;font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
   color:#097186;margin-bottom:16px}
-.hp-mfg-head h2{font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.hp-mfg-head h2{font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(25px,3.1vw,38px);font-weight:800;line-height:1.2;letter-spacing:-.02em;
   color:#0F172A;margin:0 0 16px;max-width:22ch}
 .hp-mfg-head p{margin:0;font-size:16.5px;line-height:1.78;color:#475569;max-width:58ch}
@@ -1148,7 +1148,7 @@ body{top:0!important;position:static!important}
   gap:22px 40px;padding:clamp(28px,3.2vw,38px) 0;
   border-top:1px solid rgba(255,255,255,.12)}
 .mf-news-copy{flex:1 1 320px;min-width:0}
-.mf-news-copy h3{font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+.mf-news-copy h3{font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(16px,1.9vw,19px);font-weight:700;letter-spacing:-.01em;
   color:#ffffff;margin:0 0 8px}
 .mf-news-copy p{margin:0;font-size:14.5px;line-height:1.65;color:#A9B6C6;max-width:56ch}
@@ -1157,7 +1157,7 @@ body{top:0!important;position:static!important}
   clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .mf-news-form input[type="email"]{
   flex:1 1 auto;min-width:0;
-  font-family:var(--font-body,Inter,system-ui,sans-serif);font-size:14.5px;line-height:1.5;
+  font-family:var(--font-body,Manrope,system-ui,sans-serif);font-size:14.5px;line-height:1.5;
   color:#ffffff;background:#1B2537;border:1px solid rgba(255,255,255,.22);
   padding:13px 15px;transition:border-color .18s,box-shadow .18s;appearance:none}
 .mf-news-form input[type="email"]::placeholder{color:#7B8A9D}
@@ -1166,7 +1166,7 @@ body{top:0!important;position:static!important}
   outline:none;border-color:#27D0F1;box-shadow:0 0 0 3px rgba(39,208,241,.22)}
 .mf-news-form button{
   flex:none;cursor:pointer;border:1px solid #27D0F1;background:#27D0F1;color:#08121F;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
   padding:13px 24px;transition:background .18s,border-color .18s}
 .mf-news-form button:hover{background:#4FDCF8;border-color:#4FDCF8}
@@ -1181,7 +1181,7 @@ body{top:0!important;position:static!important}
 /* ---- footer contact: two registered offices ---- */
 .mf-contact .mf-addr{display:block;line-height:1.6}
 .mf-contact .mf-addr b{display:block;margin-bottom:3px;
-  font-family:var(--font-head,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
   font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffffff}
 .mf-contact .mf-tel-note{color:#7B8A9D;font-size:13px}
 
@@ -1192,7 +1192,7 @@ body{top:0!important;position:static!important}
 .hs-grid{display:grid;grid-template-columns:1.05fr .95fr;
   gap:clamp(34px,5vw,72px);align-items:center}
 .hs-grid.is-flipped .hs-fig{order:-1}
-.hs-copy h2{font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+.hs-copy h2{font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:clamp(25px,3.1vw,38px);font-weight:800;line-height:1.2;letter-spacing:-.02em;
   color:#0F172A;margin:0 0 18px;max-width:20ch}
 .hs-copy > p{margin:0;font-size:16.5px;line-height:1.78;color:#475569;max-width:58ch}
@@ -1205,7 +1205,7 @@ body{top:0!important;position:static!important}
 .hs-list li strong{color:#0F172A}
 .hs-foot{margin:24px 0 0;font-size:15.5px;line-height:1.7;color:#475569;max-width:52ch}
 .hs-btn{display:inline-flex;align-items:center;gap:10px;margin-top:30px;
-  font-family:var(--font-display,'Montserrat',system-ui,sans-serif);
+  font-family:var(--font-display,'Space Grotesk',system-ui,sans-serif);
   font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
   background:#142D66;color:#FFFFFF;border:1px solid #142D66;padding:16px 28px;
   transition:background .2s,border-color .2s,transform .2s}
@@ -1239,7 +1239,7 @@ body{top:0!important;position:static!important}
   display:flex;align-items:center;background:#0f172a;color:#ffffff}
 .util .wrap{display:flex;align-items:center;gap:26px;padding-block:0}
 .util a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;
-  font-family:var(--font-body,Inter,system-ui,sans-serif);font-size:13px;line-height:1;
+  font-family:var(--font-body,Manrope,system-ui,sans-serif);font-size:13px;line-height:1;
   color:#ffffff;transition:color .2s}
 .util a:hover{color:#27D0F1}
 .util svg{width:14px;height:14px;flex:none;color:#27D0F1}
@@ -1279,6 +1279,107 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
 }
 @media (max-width:400px){
   .util a:nth-child(2) span{display:none}
+}
+
+/* ---- homepage stats: centred cells, consistent value size ---- */
+.sec-stats .stats > div{text-align:center}
+.sec-stats .stat-num{font-size:clamp(24px,3.1vw,34px)}
+.sec-stats .stat-lbl{margin-top:6px}
+
+/* ---- footer contact: tight, icon-aligned, single vertical rhythm ---- */
+.mf-contact li{display:grid;grid-template-columns:17px 1fr;column-gap:12px;
+  align-items:start;padding:0 0 14px;font-size:14.5px;line-height:1.55;color:#C8D0E2}
+.mf-contact li:last-child{padding-bottom:0}
+.mf-contact svg{width:17px;height:17px;flex:none;margin-top:4px;color:#27D0F1}
+.mf-contact .mf-addr{display:block;line-height:1.55}
+.mf-contact .mf-addr b{display:block;margin-bottom:4px;
+  font-family:var(--font-head,'Space Grotesk',system-ui,sans-serif);
+  font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ffffff}
+.mf-contact .mf-addr{color:#A9B6C6}
+.mf-contact li a{color:#C8D0E2}
+.mf-contact li br + a{display:inline-block;margin-top:4px}
+.mf-contact .mf-tel-note{color:#7B8A9D;font-size:12.5px}
+.mf-intl{margin-top:22px}
+
+/* ---- case-study summary strip: same datasheet treatment as the product
+     spec strip (.readout) — light ground, hairline rules, dark values ---- */
+.czc-facts,.dsc-facts{background:var(--white);color:var(--charcoal);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.czc-facts .cell,.dsc-facts .cell{border-left:1px solid var(--line);
+  padding:clamp(24px,3vw,36px) clamp(18px,2.2vw,28px)}
+.czc-facts .cell:first-child,.dsc-facts .cell:first-child{border-left:0}
+.czc-facts dt,.dsc-facts dt{font-family:var(--font-head);font-size:10.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+.czc-facts dd,.dsc-facts dd{margin:0;font-family:var(--font-head);
+  font-size:clamp(25px,3.1vw,36px);font-weight:700;line-height:1.05;letter-spacing:-.02em;
+  color:var(--charcoal);font-variant-numeric:tabular-nums}
+.czc-facts .alt,.dsc-facts .alt{display:block;margin-top:8px;font-family:var(--font-body);
+  font-size:13.5px;font-weight:500;letter-spacing:0;color:var(--field-hint);
+  font-variant-numeric:tabular-nums}
+@media (max-width:1024px){
+  .czc-facts .cell:nth-child(odd),.dsc-facts .cell:nth-child(odd){border-left:0}
+  .czc-facts .cell:nth-child(n+3),.dsc-facts .cell:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:620px){
+  .czc-facts .cell,.dsc-facts .cell{border-left:0;border-top:1px solid var(--line)}
+  .czc-facts .cell:first-child,.dsc-facts .cell:first-child{border-top:0}
+}
+
+/* ==========================================================
+   ENGINEERING DATASHEET LAYER
+   Metric banners and spec tables restyled as technical
+   documents: no solid fills, hairline rules, tabular mono.
+   Colours unchanged — white ground, navy/teal accents.
+   ========================================================== */
+:root{--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* ---- metric banner: .readout ---- */
+.readout{background:var(--white);color:var(--charcoal);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.readout .cell{border-left:1px solid var(--line);
+  padding:clamp(24px,3vw,36px) clamp(18px,2.2vw,28px)}
+.readout .cell:first-child{border-left:0}
+.readout dt{font-family:var(--font-head);font-size:10.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:10px}
+.readout dd{font-family:var(--font-head);font-size:clamp(25px,3.1vw,36px);font-weight:700;
+  line-height:1.05;letter-spacing:-.02em;color:var(--charcoal);
+  font-variant-numeric:tabular-nums}
+.readout .alt{display:block;font-family:var(--font-body);font-size:13.5px;font-weight:500;
+  letter-spacing:0;color:var(--field-hint);margin-top:8px;
+  font-variant-numeric:tabular-nums}
+
+/* ---- metric banner: .tx-badges (transmitter pages) ---- */
+.tx-badges{background:var(--white);color:var(--charcoal);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tx-badges li{border-left:1px solid var(--line);padding:clamp(20px,2.4vw,28px) 16px}
+.tx-badges li:first-child{border-left:0}
+.tx-badges b{display:block;font-family:var(--font-head);font-weight:700;
+  font-size:clamp(19px,2.3vw,26px);line-height:1.1;letter-spacing:-.02em;
+  color:var(--charcoal);font-variant-numeric:tabular-nums}
+.tx-badges span{display:block;margin-top:9px;font-family:var(--font-head);
+  font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent-ink)}
+
+/* ---- spec tables ---- */
+table.spec thead th{background:transparent;color:var(--charcoal);
+  font-family:var(--font-head);font-size:10.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;
+  padding:0 20px 12px;border-bottom:2px solid var(--charcoal)}
+table.spec tbody tr:nth-child(even){background:transparent}
+table.spec th,table.spec td{border-left:0;border-right:0}
+table.spec td{padding:14px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+table.spec tbody tr:last-child td{border-bottom:1px solid var(--line)}
+table.spec td:first-child{font-family:var(--font-head);font-weight:600;
+  color:var(--charcoal);text-align:left;white-space:normal;padding-left:0}
+table.spec td:not(:first-child){font-family:var(--mono);font-size:13.5px;
+  line-height:1.6;color:var(--slate);font-variant-numeric:tabular-nums}
+table.spec thead th:first-child{padding-left:0}
+.tbl-wrap{border:0}
+
+@media (max-width:767px){
+  table.spec td{padding:12px 14px}
+  table.spec td:not(:first-child){font-size:12.5px}
+  table.spec td:first-child,table.spec thead th:first-child{padding-left:0}
 }
 
 /* ==========================================================
@@ -1569,6 +1670,7 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
           <a href="case-study-deepsend.html">DeepSend 2,000 kW</a>
           <a href="case-study-subzero.html">SubZero Prime Loss</a>
           <a href="case-study-cryoflow.html">CryoFlow Metering</a>
+          <a href="case-study-apex-800.html">APEX 800 Reliability</a>
         </div>
       </div>
       <a href="#certifications">Certifications</a>
@@ -1655,6 +1757,7 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
       <a href="case-study-deepsend.html">DeepSend 2,000 kW</a>
       <a href="case-study-subzero.html">SubZero Prime Loss</a>
       <a href="case-study-cryoflow.html">CryoFlow Metering</a>
+      <a href="case-study-apex-800.html">APEX 800 Reliability</a>
     </div>
   </div>
   <a href="#certifications">Certifications</a>
@@ -1695,7 +1798,7 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
 <section class="sec-stats">
   <div class="wrap">
     <div class="stats">
-      <div><div class="stat-num">20+</div><div class="stat-lbl">Years in cryogenic engineering</div></div>
+      <div><div class="stat-num">Since 2013</div><div class="stat-lbl">Cryogenic engineering &amp; manufacturing</div></div>
       <div><div class="stat-num">6,500+</div><div class="stat-lbl">Units in service worldwide</div></div>
       <div><div class="stat-num">30+</div><div class="stat-lbl">Countries served</div></div>
       <div><div class="stat-num">99.5%</div><div class="stat-lbl">System on-time delivery</div></div>
@@ -1816,7 +1919,7 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
       <div class="trust reveal">
         <div class="ic"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
         <h3>Proven Performance</h3>
-        <p>Industry-leading Mean Time Between Failures (MTBF) driven by superior bearings, precision machining, and robust motor designs.</p>
+        <p>Long mean time between failures, from cartridge-mounted bearings, 0.01 mm machining tolerances and close-coupled motor arrangements that remove alignment as a failure mode.</p>
       </div>
       <div class="trust reveal">
         <div class="ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></div>
@@ -2201,8 +2304,8 @@ html{scroll-padding-top:calc(var(--util-h) + var(--header-h) + 16px)}
       </div>
       <div>
         <ul class="mf-contact">
-          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>USA (Manufacturing)</b>30910 Kingsland Boulevard, Brookshire, Texas 77423</span></li>
-          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>Canada (Distribution)</b>Unit 116, Airport Business Park &mdash; Building G, 10770 25 Street NE, Calgary, AB T3N 1A6</span></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>USA</b>30910 Kingsland Boulevard, Brookshire, Texas 77423</span></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="mf-addr"><b>Canada</b>Unit 116, Airport Business Park &mdash; Building G, 10770 25 Street NE, Calgary, AB T3N 1A6</span></li>
           <li><svg aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+12814735514">+1 281 473 5514</a> <span class="mf-tel-note">(US)</span><br><a href="tel:+14038004087">+1 (403) 800-4087</a> <span class="mf-tel-note">(Canada)</span></span></li>
           <li><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:sales@cryovantausa.com">sales@cryovantausa.com</a></li>
         </ul>

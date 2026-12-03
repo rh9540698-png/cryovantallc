@@ -352,6 +352,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://cryovantallc.com/case-study-apex-800.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://cryovantallc.com/apex-800-field-installation.jpg</image:loc>
+      <image:title>APEX 800 Smart Pressure Transmitter field installation</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://cryovantallc.com/training-sessions.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
